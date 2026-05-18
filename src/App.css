@@ -1,0 +1,8 @@
+/* App.css is mostly handled by index.css for global styles */
+.app-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  width: 100%;
+}
